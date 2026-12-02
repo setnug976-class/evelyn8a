@@ -1,0 +1,319 @@
+body {
+    background-color : rgb(121, 13, 22)
+}
+
+header {
+    background-color: rgb(245, 239, 225);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px;
+    border-radius: 0 50px;
+    border-bottom: 6px solid rgb(121, 13, 22);
+}
+
+/* Navigasi Mendatar */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color:  rgb(121, 13, 22);
+    font-weight: bold;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: rgb(139, 154, 110);
+    text-decoration: underline;
+    text-underline-offset: 12px;
+    text-decoration-color: #c45e55;
+}
+
+/* Tombol Header */
+.btn-hire {
+    background-color: rgb(139, 154, 110);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 0 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    border-bottom: 4px solid #c45e55;
+}
+
+.btn-hire:hover {
+    background-color: rgb(139, 154, 110);
+}
+
+/* Hero Section Styling */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.left-hero {
+    flex: 1;
+}
+
+.left-hero h3 {
+    color: rgb(119, 100, 65);
+    font-size: 20px;
+    margin-bottom: 10px;
+    padding: 25px;
+    border-radius: 0 50px;
+    border-bottom: 6px solid rgb(197, 158, 99);
+    background-color: rgb(218, 204, 143);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    
+}
+
+.left-hero h1 {
+    font-size: 48px;
+    color: rgb(245, 239, 225);
+    margin: 15px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+.left-hero p {
+    color: rgb(245, 239, 225);
+    font-size: 18px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    margin-bottom: 25px;
+}
+
+.btn-explore {
+    background-color: rgb(218, 204, 143);
+    color: rgb(119, 100, 65);
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.right-hero {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.right-hero img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid #FFF1D1;
+}
+.right-hero img:hover {
+    transform: scale(1.1);
+    transition: all ease-in-out .3s;
+    transform: rotate(360deg);
+}
+
+.span-hero {
+    background-image: Linear-gradient(to right, rgb(126, 172, 181), #c45e55, rgb(121, 13, 22));
+    padding: 10px 20px;
+    border-left: 15px solid rgb(13, 173, 179);
+    border-radius: 0 0 0 25px;
+}
+
+.span-hero:hover {
+    color: #c45e55;
+    display: inline-block;
+    transform: rotate(1deg);
+}
+
+#about {
+    background-image: linear-gradient(to right,rgb(235, 226, 204), rgb(245, 239, 225));
+    padding: 25px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+#about h1 {
+    color: rgb(139, 154, 110);
+}
+.left-about {
+    width: 60%;
+}
+.card {
+    background-color: rgb(235, 226, 204);
+    padding: 20px;
+    flex: 1;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 300px;
+    margin-top: 20px;
+    border-left: 20px solid rgb(121, 13, 22);
+    border-radius: 0 0 0 40px;
+    box-shadow: 8px 8px 10px #362e2c;
+}
+
+.card:hover {
+    transform: scale(.8);
+    transition: all ease-in-out .8s;
+
+}
+#projects h1 {
+    color: rgb(139, 154, 110);
+    text-align: center;
+}
+
+.projects-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+}
+.project-card {
+    background-color: rgb(235, 226, 204);
+    padding: 20px;
+    min-width: 300px;
+    border-radius: 0 0 0 40px;
+    border-left: 12px groove rgb(139, 154, 110);
+}
+.project-card h3 {
+    color: rgb(139, 154, 110);
+    text-align: center;
+}
+.project-card:hover {
+    transform: scale(0.9);
+    transition: all ease-in-out 0.5s;
+    box-shadow: 4px 4px 10px rgb(235, 226, 204);
+    cursor: pointer;
+}
+
+.project-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 40px;
+}
+
+.project-card img {
+    width: 80%;
+    display: block;
+    margin: 0 auto;
+}
+
+/* ===== CONTACT: 2 columns ===== */
+  .contact {
+    display: flex;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 60px 20px;
+  }
+
+  .contact-info,
+  .contact-form {
+    flex: 1;
+  }
+
+  /* Left column */
+  .contact-info h2 {
+    color: rgb(235, 226, 204);
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+  }
+
+  .contact-info p {
+    margin-bottom: 20px;
+    color: white;
+  }
+
+  .contact-info a {
+    display: block;
+    width: fit-content;
+    margin-bottom: 12px;
+    padding: 8px 20px;
+    background: white;
+    color: #1f2a5c;
+    font-weight: bold;
+    text-decoration: none;
+    border: 2px solid #1f2a5c;
+    border-radius: 30px;
+  }
+
+  .contact-info a:hover {
+    background: rgb(139, 154, 110);
+  }
+
+  /* Right column */
+  .contact-form {
+    background: white;
+    padding: 30px;
+    border: 2px solid #1f2a5c;
+    border-radius: 20px;
+    box-shadow: 8px 8px 0 rgb(182, 179, 179);
+  }
+
+  .contact-form h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+
+  .contact-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 4px;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 10px;
+    font-family: inherit;
+    font-size: 16px;
+    border: 2px solid #1f2a5c;
+    border-radius: 10px;
+    background: #eaf2ff;
+  }
+
+  .contact-form button {
+    padding: 12px 28px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    color : rgb(235, 226, 204);
+    background: rgb(126, 172, 181);
+    border: none;
+    border-radius: 0 12px 0 12px;
+    cursor: pointer;
+  }
+
+  .contact-form button:hover {
+    background: rgb(88, 136, 146);
+    color: #1f2a5c;
+    border: 2px solid #450d0d;
+  }
+
+  /* ===== FOOTER: 1 column ===== */
+  .footer {
+    background: #450d0d;
+    color: #eaf2ff;
+    text-align: center;
+    padding: 40px 20px;
+  }
+.footer h3 {
+  color:  rgb(235, 226, 204);
+}
+  .footer h5 {
+    color: rgb(235, 226, 204);
+    margin-bottom: 10px;
+  }
+
